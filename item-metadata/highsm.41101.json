@@ -1,0 +1,1775 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Highsmith, C. M., photographer. (2016) <cite>Modernist stairway and bookstacks inside the Allen County Public Library in Fort Wayne, Indiana</cite>. Indiana Fort Wayne United States Allen County, 2016. -09-24. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2016631919/.",
+    "chicago": "Highsmith, Carol M, photographer. <cite>Modernist stairway and bookstacks inside the Allen County Public Library in Fort Wayne, Indiana</cite>. Indiana Fort Wayne United States Allen County, 2016. -09-24. Photograph. https://www.loc.gov/item/2016631919/.",
+    "mla": "Highsmith, Carol M, photographer. <cite>Modernist stairway and bookstacks inside the Allen County Public Library in Fort Wayne, Indiana</cite>. -09-24. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2016631919/&gt;."
+  },
+  "item": {
+    "_version_": 1730909496486658048,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2016631919/",
+      "http://www.loc.gov/item/2016631919/",
+      "http://www.loc.gov/pictures/item/2016631919/",
+      "https://www.loc.gov/pictures/collection/highsm/item/2016631919/",
+      "http://www.loc.gov/pictures/collection/highsm/item/2016631919/",
+      "http://www.loc.gov/resource/highsm.41101/",
+      "https://hdl.loc.gov/loc.pnp/highsm.41101",
+      "http://lccn.loc.gov/2016631919"
+    ],
+    "call_number": "LC-DIG-highsm- 41101 (ONLINE) [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Highsmith, Carol M., 1946-, photographer"
+    ],
+    "contributors": [
+      {
+        "highsmith, carol m.": "https://www.loc.gov/search/?fa=contributor:highsmith,+carol+m.&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2020-09-24T13:25:53Z",
+    "created_published": [
+      "2016-09-24."
+    ],
+    "created_published_date": "2016-09-24.",
+    "date": "2016-01-01",
+    "dates": [
+      {
+        "2016": "https://www.loc.gov/search/?dates=2016/2016&fo=json"
+      }
+    ],
+    "description": [
+      "1 photograph : digital, tiff file, color."
+    ],
+    "digital_id": [
+      "highsm 41101 //hdl.loc.gov/loc.pnp/highsm.41101"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-08-31T05:43:04.152Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/highsm/item/2016631919/#highsm",
+      "http://lccn.loc.gov/2016631919#catalog-split-06"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Digital photographs--Color--2010-2020."
+    ],
+    "genre": [
+      "Digital photographs--Color--2010-2020"
+    ],
+    "group": [
+      "highsm",
+      "catalog-split-06",
+      "catalog",
+      "carol-m-highsmith",
+      "main-catalog-split-06",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2016631919/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:41100:41101/full/pct:3.125/0/default.jpg#h=181&w=271",
+      "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:41100:41101/full/pct:6.25/0/default.jpg#h=362&w=543",
+      "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:41100:41101/full/pct:12.5/0/default.jpg#h=724&w=1086",
+      "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:41100:41101/full/pct:25/0/default.jpg#h=1448&w=2172"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "LC-DIG-highsm- 41101 (ONLINE) [P&P]",
+      "contributors": [
+        "Highsmith, Carol M., 1946- photographer."
+      ],
+      "control_number": "2016631919",
+      "created": "2020-09-24T13:25:53Z",
+      "created_published": "2016-09-24.",
+      "created_published_date": "2016-09-24.",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Highsmith%2C%20Carol%20M.%2C%201946-&co=highsm",
+          "role": "photographer",
+          "title": "Highsmith, Carol M., 1946-"
+        }
+      ],
+      "date": "2016-09-24.",
+      "digital_id": [
+        "highsm 41101 //hdl.loc.gov/loc.pnp/highsm.41101"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Digital%20photographs--Color--2010-2020.&co=highsm",
+          "title": "Digital photographs--Color--2010-2020."
+        }
+      ],
+      "genre": [
+        "Digital photographs--Color--2010-2020"
+      ],
+      "id": "2016631919",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2016631919/",
+      "marc": "https://www.loc.gov/pictures/item/2016631919/marc/",
+      "medium": [
+        "1 photograph : digital, tiff file, color."
+      ],
+      "medium_brief": "1 photograph :",
+      "mediums": [
+        "1 photograph : digital, tiff file, color."
+      ],
+      "modified": "2020-09-24T13:25:53Z",
+      "notes": [
+        "Title, date and keywords based on information provided by the photographer.",
+        "Credit line: Photographs in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.",
+        "Purchase; Carol M. Highsmith Photography, Inc.; 2016; (DLC/PP-2016:103-1).",
+        "Forms part of the Carol M. Highsmith Archive."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2016631919",
+        "https://www.loc.gov/item/hig2016001920"
+      ],
+      "other_control_numbers": [
+        "19381627",
+        "hig2016001920"
+      ],
+      "part_of": "Highsmith, Carol M., 1946- Carol M. Highsmith Archive.",
+      "place": [
+        {
+          "latitude": "",
+          "link": "https://www.loc.gov/pictures/related/?fi=place&q=Indiana--Allen%20County--Fort%20Wayne&co=highsm",
+          "longitude": "",
+          "title": "Indiana--Allen County--Fort Wayne"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-highsm-41101 (original digital file)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/highsm.41101"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/highsm/41100/41101_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/highsm/41100/41101r.jpg",
+      "sort_date": "2016",
+      "source_collection": [
+        "Highsmith, Carol M., 1946- Carol M. Highsmith Archive."
+      ],
+      "source_created": "2016-10-26T00:00:00Z",
+      "source_modified": "2020-09-15T08:42:26Z",
+      "subject_headings": [
+        "United States--Indiana--Allen County--Fort Wayne.",
+        "America",
+        "Allen County Public Library",
+        "Public libraries",
+        "libraries",
+        "Indiana--Allen County--Fort Wayne"
+      ],
+      "subjects": [
+        "United States--Indiana--Allen County--Fort Wayne",
+        "America",
+        "Allen County Public Library",
+        "Public libraries",
+        "Libraries"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/highsm/41100/41101_150px.jpg",
+      "title": "Modernist stairway and bookstacks inside the Allen County Public Library in Fort Wayne, Indiana"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2016631919",
+    "link": "https://www.loc.gov/pictures/item/2016631919/",
+    "location": [
+      "indiana",
+      "fort wayne",
+      "united states",
+      "allen county"
+    ],
+    "location_city": [
+      "fort wayne"
+    ],
+    "location_country": [
+      "united states"
+    ],
+    "location_county": [
+      "allen county"
+    ],
+    "location_state": [
+      "indiana"
+    ],
+    "locations": [
+      {
+        "allen county": "https://www.loc.gov/search/?fa=location:allen+county&fo=json"
+      },
+      {
+        "fort wayne": "https://www.loc.gov/search/?fa=location:fort+wayne&fo=json"
+      },
+      {
+        "indiana": "https://www.loc.gov/search/?fa=location:indiana&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "fort wayne": "https://www.loc.gov/search/?fa=location_city:fort+wayne&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+      }
+    ],
+    "locations_county": [
+      {
+        "allen county": "https://www.loc.gov/search/?fa=location_county:allen+county&fo=json"
+      }
+    ],
+    "locations_state": [
+      {
+        "indiana": "https://www.loc.gov/search/?fa=location_state:indiana&fo=json"
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2016631919/marc/",
+    "medium": [
+      "1 photograph : digital, tiff file, color."
+    ],
+    "medium_brief": "1 photograph :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2020-09-24T13:25:53Z",
+    "notes": [
+      "Title, date and keywords based on information provided by the photographer.",
+      "Credit line: Photographs in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.",
+      "Purchase; Carol M. Highsmith Photography, Inc.; 2016; (DLC/PP-2016:103-1).",
+      "Forms part of the Carol M. Highsmith Archive."
+    ],
+    "number": [
+      "online resource",
+      "http://www.loc.gov/item/2016631919",
+      "http://www.loc.gov/item/19381627",
+      "http://www.loc.gov/item/hig2016001920",
+      "2016631919",
+      "2020-09-15t08:42:26"
+    ],
+    "number_carrier_type": [
+      "online resource"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/19381627",
+      "http://www.loc.gov/item/hig2016001920",
+      "http://www.loc.gov/item/2016631919"
+    ],
+    "number_lccn": [
+      "2016631919"
+    ],
+    "number_source_modified": [
+      "2020-09-15t08:42:26"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "19381627",
+      "hig2016001920"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2016631919/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2016631919/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2016631919/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 70435,
+        "title": "highsmith (carol m.) archive",
+        "url": "https://www.loc.gov/collections/carol-m-highsmith/?fo=json"
+      },
+      {
+        "count": 908486,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163514,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1906302,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=Indiana--Allen%20County--Fort%20Wayne&co=highsm",
+        "longitude": "",
+        "title": "Indiana--Allen County--Fort Wayne"
+      }
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=highsm&pk=2016631919&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-highsm-41101 (original digital file)",
+    "reproductions": [
+      "<p>Some images in this collection are described in groups; others are  described individually. In some cases, all of the images in the  group display online, in other cases they do not. </p>\r\n<p>You can download online images yourself.  Alternatively, you can  purchase copies of various types. </p>\r\n<ol class=\"margin-bottom-double-li\">\r\n\t<li><strong>Determine whether the desired materials can be retrieved  online.</strong>\r\n\t\t<ul class=\"plain margin-bottom-single-li\">\r\n\t\t\t<li>Look in the <strong>Medium</strong> field above to determine whether  the description is for one photograph or more than one.</li>\r\n\t\t\t<li>If the description is for a single item and it is displaying, you can download or purchase a print.  Cite the number that begins  with \"LC-DIG...\" when purchasing copies through Library of Congress Duplication Services. </li>\r\n\t\t\t<li>If the description is for more than one item and there is  a \"Click for more images\" icon displaying, select that.  Individual images will display; you can download or purchase prints.  Cite the number that begins with \"LC-DIG...\" when purchasing  copies through Library of Congress Duplication Services. </li>\r\n\t\t\t<li>If the description is for more than one item and there is no \"Click for more images\" icon displaying, return to the \"About this Item\" tab and select the \"<em>Check for online items from this group</em>\" link.  Then select the \"Obtaining Copies\" tab for any retrieved items that are of interest. </li>\r\n\t\t</ul>\r\n\t</li>\r\n\t<li><strong>If the images do not display online</strong> -- Select images for reproduction through one of these methods:\r\n\t\t<ul class=\"plain margin-bottom-single-li\">\r\n\t\t\t<li>Visit the Prints &amp; Photographs Reading Room and request to view  the group (general information about service in the reading room is  available at: <a href=\"https://www.loc.gov/rr/print/info/001_ref.html\">https://www.loc.gov/rr/print/info/001_ref.html</a>).</li>\r\n\t\t\t<li>P&amp;P reading room staff can provide up to 15 photocopies of items  per calendar year. (Color images cannot be photocopied.) For assistance,  see our <a href=\"https://ask.loc.gov/prints-photographs/\">Ask a Librarian</a> page. OR</li>\r\n\t\t\t<li>Hire a freelance researcher to do further selection for you  (a list of researchers is available at: <a href=\"https://www.loc.gov/rr/print/resource/013_pic.html\">https://www.loc.gov/rr/print/resource/013_pic.html</a>). </li>\r\n\t\t</ul>\r\n\t</li>\r\n</ol>\r\n<h4>Purchasing Copies</h4>\r\n<p>Library of Congress Duplication Services can make copies of various  types from images in Prints &amp; Photographs Division Collections.   Price lists, contact information, and order forms are available on the <a href=\"https://www.loc.gov/preserv/pds/\">Duplication Services Web site</a>.</p>\r\n<p>Carol M. Highsmith sells prints of her photographs at: <a target=\"_blank\" href=\"http://photographsamerica.com/\">http://photographsamerica.com/ <i class=\"icon icon-external-link\"><span>External</span></i></a> .</p>\r\n"
+    ],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/highsm.41101"
+    ],
+    "resources": [
+      {
+        "caption": "original digital file",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/highsm/41100/41101t.gif",
+        "url": "https://www.loc.gov/resource/highsm.41101/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/482_high.html\">Carol M. Highsmith - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.480423,
+    "shard": "00",
+    "shelf_id": "LC-DIG-highsm- 41101 (ONLINE) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "2016",
+    "source_collection": "Highsmith, Carol M., 1946- Carol M. Highsmith Archive.",
+    "source_created": "2016-10-26T00:00:00Z",
+    "source_modified": "2020-09-15T08:42:26Z",
+    "subject": [
+      "libraries",
+      "allen county",
+      "public libraries",
+      "indiana",
+      "united states",
+      "fort wayne",
+      "color",
+      "allen county public library",
+      "digital photographs",
+      "america"
+    ],
+    "subject_headings": [
+      "United States--Indiana--Allen County--Fort Wayne",
+      "America",
+      "Allen County Public Library",
+      "Public libraries",
+      "Libraries"
+    ],
+    "subjects": [
+      {
+        "allen county": "https://www.loc.gov/search/?fa=subject:allen+county&fo=json"
+      },
+      {
+        "allen county public library": "https://www.loc.gov/search/?fa=subject:allen+county+public+library&fo=json"
+      },
+      {
+        "america": "https://www.loc.gov/search/?fa=subject:america&fo=json"
+      },
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "digital photographs": "https://www.loc.gov/search/?fa=subject:digital+photographs&fo=json"
+      },
+      {
+        "fort wayne": "https://www.loc.gov/search/?fa=subject:fort+wayne&fo=json"
+      },
+      {
+        "indiana": "https://www.loc.gov/search/?fa=subject:indiana&fo=json"
+      },
+      {
+        "libraries": "https://www.loc.gov/search/?fa=subject:libraries&fo=json"
+      },
+      {
+        "public libraries": "https://www.loc.gov/search/?fa=subject:public+libraries&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/highsm/41100/41101_150px.jpg",
+    "timestamp": "2022-04-23T14:25:30.552Z",
+    "title": "Modernist stairway and bookstacks inside the Allen County Public Library in Fort Wayne, Indiana",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2016631919/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/96519459/",
+        "http://www.loc.gov/item/96519459/",
+        "http://www.loc.gov/pictures/item/96519459/",
+        "https://www.loc.gov/pictures/collection/cph/item/96519459/",
+        "http://www.loc.gov/pictures/collection/cph/item/96519459/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g03287",
+        "https://hdl.loc.gov/loc.pnp/cph.3g03287",
+        "http://www.loc.gov/resource/cph.3g03287/",
+        "http://www.loc.gov/resource/mcmanusyoung.19459/",
+        "http://www.loc.gov/resource/mcmanusyoung.19459.2/",
+        "https://hdl.loc.gov/loc.rbc/mcmanusyoung.19459.2",
+        "http://lccn.loc.gov/96519459",
+        "https://hdl.loc.gov/loc.rbc/mcmanusyoung.19459",
+        "https://search.catalog.loc.gov/instances/8d7568ca-a359-51aa-9f4a-fbee71d69505",
+        "http://www.loc.gov/resource/rbc.2008mcmanusyoung19459/",
+        "http://www.loc.gov/resource/19459.2/"
+      ],
+      "campaigns": [],
+      "date": "1903",
+      "dates": [
+        "1903"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-17T12:44:12.625Z",
+      "group": [
+        "cph",
+        "pp/var",
+        "catalog-split-00",
+        "catalog",
+        "paprika-rbc",
+        "miscellaneous-items-high-demand",
+        "variety-stage-pp",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/96519459/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008mcmanusyoung19459:00010000/full/pct:6.25/0/default.jpg"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif",
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-10-05t20:31:36.700000",
+        "http://www.loc.gov/resource/rbc0001.2008mcmanusyoung19459",
+        "http://www.loc.gov/item/11683170",
+        "http://www.loc.gov/item/96519459",
+        "sheet",
+        "96519459"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "vaudeville and popular entertainment",
+        "prints and photographs division",
+        "catalog",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 10.416441,
+      "shelf_id": "McManus-Young Collection <item> [Rare Book RR]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "houdini, harry",
+        "lithographs",
+        "color",
+        "associated objects",
+        "performing arts posters",
+        "german"
+      ],
+      "timestamp": "2026-10-17T12:47:21.648Z",
+      "title": "[Houdini at the Wintergarten, Berlin]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/96519459/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2007581635",
+        "http://www.loc.gov/item/2007581635/",
+        "https://search.catalog.loc.gov/instances/4473cf7c-2121-5829-a6de-b7593a084e83",
+        "http://www.loc.gov/resource/rbc.kislak2007581635/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jay i. kislak collection (library of congress)",
+        "wyeth, n. c. (newell convers)",
+        "united states postal service",
+        "mystic stamp company"
+      ],
+      "date": "2001",
+      "dates": [
+        "2001"
+      ],
+      "description": [
+        "Sheet of 20 thirty-four cent postage stamps of reproductions of American illustrators work issued in February 2001 by the U.S. Postal Service including depiction of the pirate Captain Bill Bones by N.C. Wyeth from the 1911 edition of Treasure Island. Also first day issue of N.C. Wyeth stamp on envelope with reproduction of the N.C. Wyeth 1911 illustration of Old Pew for Treasure Island issued by the Mystic Stamp Company of Camden, NY with New York, NY cancellation of February 1, 2001. Accompanied by explanatory card (11 x 18 cm.) printed for an exhibition on pirates and enlarged color photocopy (28 x 22 cm.) of the N.C. Wyeth stamp."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-16T23:13:53.655Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2007581635/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007581635:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007581635:0001/full/pct:12.5/0/default.jpg#h=404&w=380",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007581635:0001/full/pct:25.0/0/default.jpg#h=809&w=761",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007581635:0001/full/pct:50.0/0/default.jpg#h=1618&w=1523",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007581635:0001/full/pct:100.0/0/default.jpg#h=3236&w=3046"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2007581635",
+        "2007-12-14t11:03:57"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "jay i. kislak collection",
+        "catalog",
+        "rare book selections"
+      ],
+      "score": 8.0648155,
+      "shelf_id": "HE6183.A7 U55 2001",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "exhibitions",
+        "american",
+        "art reproductions",
+        "first day covers (philately)",
+        "stevenson, robert louis",
+        "color",
+        "united states",
+        "treasure island",
+        "pirates",
+        "art on postage stamps",
+        "illustrations",
+        "postage stamps"
+      ],
+      "timestamp": "2026-10-16T23:30:01.546Z",
+      "title": "American illustrators commemorative stamps",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2007581635/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/06010169",
+        "http://www.loc.gov/item/06010169/",
+        "http://www.loc.gov/resource/gdcmassbookdig.tributebookrecor00good/",
+        "https://www.loc.gov/pictures/item/06010169/",
+        "http://www.loc.gov/pictures/item/06010169/",
+        "https://www.loc.gov/pictures/collection/casebk/item/06010169/",
+        "http://www.loc.gov/pictures/collection/casebk/item/06010169/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00052030171",
+        "http://www.loc.gov/resource/scd0001.00052030171/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "goodrich, frank b. (frank boott)"
+      ],
+      "date": "1865",
+      "dates": [
+        "1865"
+      ],
+      "description": [
+        "3 p.l., [3]-512 p. illus., plates. 28 cm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-28T06:33:41.021Z",
+      "group": [
+        "paprika-iabooks",
+        "casebk",
+        "catalog-split-07",
+        "catalog",
+        "case-books",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/06010169/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:tributebookrecor00good:tributebookrecor00good_0009/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:tributebookrecor00good:tributebookrecor00good_0009/full/pct:12.5/0/default.jpg#h=366&w=231",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:tributebookrecor00good:tributebookrecor00good_0009/full/pct:25.0/0/default.jpg#h=732&w=463",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:tributebookrecor00good:tributebookrecor00good_0009/full/pct:50.0/0/default.jpg#h=1465&w=926",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:tributebookrecor00good:tributebookrecor00good_0009/full/pct:100.0/0/default.jpg#h=2931&w=1853"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "06010169",
+        "http://www.loc.gov/item/7270454",
+        "2023-01-11t16:49:04"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing",
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "prints and photographs division",
+        "case books",
+        "catalog",
+        "selected digitized books"
+      ],
+      "score": 6.0437894,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/tributebookrecor00good/.resource.json",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "civilian relief",
+        "united states",
+        "history",
+        "civil war"
+      ],
+      "timestamp": "2025-08-28T10:43:03.499Z",
+      "title": "The tribute book, a record of the munificence, self-sacrifice and patriotism of the  American people during the war for the union ...",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/06010169/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/35034276",
+        "http://www.loc.gov/item/35034276/",
+        "http://www.loc.gov/resource/gdcmassbookdig.villagefarmcott00clea/",
+        "https://www.loc.gov/pictures/item/35034276/",
+        "http://www.loc.gov/pictures/item/35034276/",
+        "https://www.loc.gov/pictures/collection/casebk/item/35034276/",
+        "http://www.loc.gov/pictures/collection/casebk/item/35034276/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00212279912",
+        "http://www.loc.gov/resource/scd0001.00212279912/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "backus, william d.",
+        "cleaveland, henry w. (henry william)",
+        "backus, samuel d."
+      ],
+      "date": "1856",
+      "dates": [
+        "1856"
+      ],
+      "description": [
+        "1 p. l., xii, 189 p. illus., XXIV pl. (incl. front., plans) 24 cm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-29T06:59:53.608Z",
+      "group": [
+        "paprika-iabooks",
+        "casebk",
+        "catalog-split-14",
+        "catalog",
+        "case-books",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/35034276/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:villagefarmcott00clea:villagefarmcott00clea_0011/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:villagefarmcott00clea:villagefarmcott00clea_0011/full/pct:12.5/0/default.jpg#h=507&w=301",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:villagefarmcott00clea:villagefarmcott00clea_0011/full/pct:25.0/0/default.jpg#h=1015&w=603",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:villagefarmcott00clea:villagefarmcott00clea_0011/full/pct:50.0/0/default.jpg#h=2030&w=1206",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:villagefarmcott00clea:villagefarmcott00clea_0011/full/pct:100.0/0/default.jpg#h=4061&w=2413"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "35034276",
+        "http://www.loc.gov/item/8766622",
+        "2019-02-13t10:29:01",
+        "1146793"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing",
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "prints and photographs division",
+        "case books",
+        "catalog",
+        "selected digitized books"
+      ],
+      "score": 6.0437894,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/villagefarmcott00clea/.resource.json",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "cottages",
+        "architecture, domestic",
+        "united states"
+      ],
+      "timestamp": "2025-08-29T11:38:10.853Z",
+      "title": "Village and farm cottages. The requirements of American village homes considered and suggested; with designs for such houses of moderate cost.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/35034276/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/02002931",
+        "http://www.loc.gov/item/02002931/",
+        "http://www.loc.gov/resource/gdcmassbookdig.historyofuniteds01loss/",
+        "https://www.loc.gov/pictures/item/02002931/",
+        "http://www.loc.gov/pictures/item/02002931/",
+        "https://www.loc.gov/pictures/collection/casebk/item/02002931/",
+        "http://www.loc.gov/pictures/collection/casebk/item/02002931/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00105461598"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lossing, benson j. (benson john)"
+      ],
+      "date": "1857",
+      "dates": [
+        "1857"
+      ],
+      "description": [
+        "viii, 672 p. incl. col. front., illus., pl. port. 26 cm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-02T06:40:30.239Z",
+      "group": [
+        "paprika-iabooks",
+        "casebk",
+        "catalog-split-01",
+        "catalog",
+        "case-books",
+        "main-catalog-split-01"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/02002931/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:historyofuniteds01loss:historyofuniteds01loss_0011/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:historyofuniteds01loss:historyofuniteds01loss_0011/full/pct:12.5/0/default.jpg#h=450&w=287",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:historyofuniteds01loss:historyofuniteds01loss_0011/full/pct:25.0/0/default.jpg#h=900&w=575",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:historyofuniteds01loss:historyofuniteds01loss_0011/full/pct:50.0/0/default.jpg#h=1801&w=1150",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:historyofuniteds01loss:historyofuniteds01loss_0011/full/pct:100.0/0/default.jpg#h=3603&w=2300"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "2024-02-16t16:31:00",
+        "02002931",
+        "http://www.loc.gov/item/7725285"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing",
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "prints and photographs division",
+        "case books",
+        "catalog",
+        "selected digitized books"
+      ],
+      "score": 6.0437894,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/historyofuniteds01loss/.resource.json",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "united states",
+        "history"
+      ],
+      "timestamp": "2025-08-02T09:16:45.048Z",
+      "title": "A history of the United States.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/02002931/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/04022956",
+        "http://www.loc.gov/item/04022956/",
+        "http://www.loc.gov/resource/gdcmassbookdig.tentingonplains00cust/",
+        "https://www.loc.gov/pictures/item/04022956/",
+        "http://www.loc.gov/pictures/item/04022956/",
+        "http://www.loc.gov/resource/scd0001.00147549726/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00147549726"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "custer, elizabeth bacon"
+      ],
+      "date": "1887",
+      "dates": [
+        "1887"
+      ],
+      "description": [
+        "xii p., 2 l., 702 p. front. (port.) illus. (incl. maps) 24 cm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-28T06:42:43.403Z",
+      "group": [
+        "paprika-iabooks",
+        "pp_other",
+        "catalog-split-12",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/04022956/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:tentingonplains00cust:tentingonplains00cust_0007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:tentingonplains00cust:tentingonplains00cust_0007/full/pct:12.5/0/default.jpg#h=418&w=236",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:tentingonplains00cust:tentingonplains00cust_0007/full/pct:25.0/0/default.jpg#h=836&w=473",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:tentingonplains00cust:tentingonplains00cust_0007/full/pct:50.0/0/default.jpg#h=1672&w=946",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:tentingonplains00cust:tentingonplains00cust_0007/full/pct:100.0/0/default.jpg#h=3344&w=1893"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/item/8669364",
+        "2019-02-08t10:12:02",
+        "04022956"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing",
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "general collections",
+        "selected digitized books",
+        "prints and photographs division"
+      ],
+      "score": 6.0437894,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/tentingonplains00cust/.resource.json",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "army",
+        "united states",
+        "george armstrong)",
+        "west (u.s.)",
+        "custer, george a.",
+        "military life",
+        "frontier and pioneer life"
+      ],
+      "timestamp": "2025-08-28T07:23:15.781Z",
+      "title": "Tenting on the plains; or General Custer in Kansas and Texas.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/04022956/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "highsm",
+      "catalog-split-06",
+      "catalog",
+      "carol-m-highsmith",
+      "main-catalog-split-06",
+      "main-catalog",
+      "cph",
+      "pp/var",
+      "catalog-split-00",
+      "paprika-rbc",
+      "miscellaneous-items-high-demand",
+      "variety-stage-pp",
+      "main-catalog-split-00",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "paprika-iabooks",
+      "casebk",
+      "catalog-split-07",
+      "case-books",
+      "main-catalog-split-07",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "pp_other",
+      "catalog-split-12",
+      "prints-and-photographs-other",
+      "main-catalog-split-12",
+      "gmd.mar",
+      "catalog-split-11",
+      "general-maps",
+      "main-catalog-split-11",
+      "ndnp/newspapers",
+      "united-states-newspaper-directory",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-08",
+      "main-catalog-split-08"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "highsm.41101",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 11.847150802612305,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/highsm.41101/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/highsm.41101/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796097107.4858086,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 181,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:41100:41101/full/pct:3.125/0/default.jpg",
+      "width": 271
+    },
+    {
+      "height": 362,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:41100:41101/full/pct:6.25/0/default.jpg",
+      "width": 543
+    },
+    {
+      "height": 724,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:41100:41101/full/pct:12.5/0/default.jpg",
+      "width": 1086
+    },
+    {
+      "height": 1448,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:41100:41101/full/pct:25/0/default.jpg",
+      "width": 2172
+    },
+    {
+      "height": 5792,
+      "info": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:41100:41101/info.json",
+      "levels": 7,
+      "mimetype": "image/jp2",
+      "size": 7709478,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/highsm/41100/41101.jp2",
+      "width": 8688
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=highsm&pk=2016631919&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2007626893",
+        "http://www.loc.gov/item/2007626893/",
+        "https://search.catalog.loc.gov/instances/d1abb876-2ea2-5592-9c76-821c2f1e6634",
+        "https://hdl.loc.gov/loc.gmd/g4094fm.gla00087",
+        "http://www.loc.gov/resource/g4094fm.gla00087/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hughes, g. l.",
+        "randall, frank m."
+      ],
+      "date": "1924",
+      "dates": [
+        "1924"
+      ],
+      "description": [
+        "Includes index. LC copy imperfect: Cover separated from binding. Available also through the Library of Congress Web site as a raster image. Vendor: John Carbonell Acquisitions control no. 2007-144"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:28.123Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-11",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2007626893/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd409m/g4094m/g4094fm/gla00087/ca000001.gif"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "allen county",
+        "indiana",
+        "united states",
+        "fort wayne",
+        "fort wayne (allen county)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2007626893",
+        "2011-07-27t11:45:27",
+        "sheet",
+        "2025-06-07t02:09:37.800000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Atlas of Fort Wayne, Indiana"
+      ],
+      "partof": [
+        "county landownership maps",
+        "cultural landscapes",
+        "catalog",
+        "geography and map division"
+      ],
+      "score": 37.56114,
+      "shelf_id": "G1404.F7 R3 1924",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps",
+        "landowners",
+        "allen county",
+        "indiana",
+        "fort wayne",
+        "united states",
+        "real property",
+        "fort wayne (ind.)",
+        "fort wayne (allen county)"
+      ],
+      "timestamp": "2026-04-29T15:53:34.229Z",
+      "title": "Atlas of Fort Wayne, Allen County, Indiana",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2007626893/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2019218564/",
+        "http://lccn.loc.gov/2019218564",
+        "https://search.catalog.loc.gov/instances/7df3f56a-f14d-5839-a528-4b74adbe8314"
+      ],
+      "campaigns": [],
+      "date": "1944",
+      "dates": [
+        "[1944 TO 9999]"
+      ],
+      "description": [
+        "Daily Began November 10, 1944. \"Independent.\" Publisher: Journal-Gazette Co., November 10, 1944- Description based on: Volume 155, [No.] 244 (September 1, 2018) (surrogate); title from masthead. Latest issue consulted: Volume 155, [No.] 244 (September 1, 2018) (surrogate)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-19T21:37:44.751Z",
+      "group": [
+        "ndnp/newspapers",
+        "catalog-split-06",
+        "catalog",
+        "united-states-newspaper-directory",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2019218564/",
+      "image_url": [],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "indiana",
+        "allen county",
+        "fort wayne"
+      ],
+      "number": [
+        "2019218564",
+        "online resource",
+        "2641-4120",
+        "1052623743",
+        "2026-04-13t21:30:13",
+        "2025-07-01t13:27:26.300000"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "directory of u.s. newspapers in american libraries",
+        "the journal gazette (fort wayne, in) 1944-current [online resource]",
+        "catalog",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "daily"
+      ],
+      "score": 36.508198,
+      "shelf_id": "Newspaper",
+      "site": [
+        "usnd",
+        "catalog"
+      ],
+      "subject": [
+        "newspapers",
+        "allen county",
+        "allen county (ind.)",
+        "indiana",
+        "fort wayne",
+        "fort wayne (ind.)",
+        "periodicals"
+      ],
+      "timestamp": "2026-05-26T20:57:55.117Z",
+      "title": "The journal gazette",
+      "type": [
+        "title"
+      ],
+      "url": "https://www.loc.gov/item/2019218564/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2007629021",
+        "http://www.loc.gov/item/2007629021/",
+        "https://search.catalog.loc.gov/instances/52b26c19-5c46-5e23-9bd4-c8192f2fe56b",
+        "https://hdl.loc.gov/loc.gmd/g4094f.ct001619",
+        "http://www.loc.gov/resource/g4094f.ct001619/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "neff, p. m."
+      ],
+      "date": "1795",
+      "dates": [
+        "1795"
+      ],
+      "description": [
+        "Pen-and-ink and watercolors. Mounted on cloth backing. \"Fort Wayne ... the first American post, built in 1794 and named for Anthony Wayne after his victory at Fallen Timbers, was located across the St. Marys from the old Miami village of Kekionga and the remains of old Fort Miami, at the present intersection of Clay and Berry streets\"--Ency. of Historic Forts, p. 281-282. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:50.832Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-13",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-13"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2007629021/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd409/g4094/g4094f/ct001619.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd409/g4094/g4094f/ct001619.gif#h=237&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd409:g4094:g4094f:ct001619/full/pct:12.5/0/default.jpg#h=491&w=310",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd409:g4094:g4094f:ct001619/full/pct:25/0/default.jpg#h=982&w=621"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "indiana",
+        "fort wayne",
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2007629021",
+        "2025-06-07t02:02:04.900000",
+        "sheet",
+        "2007-04-09t08:10:18"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "cities and towns",
+        "military battles and campaigns",
+        "catalog",
+        "geography and map division"
+      ],
+      "score": 23.440886,
+      "shelf_id": "G4094.F7 1795 .N4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "indiana",
+        "united states",
+        "maps, manuscript",
+        "fort wayne (ind.)",
+        "fort wayne"
+      ],
+      "timestamp": "2026-04-29T15:54:17.394Z",
+      "title": "Indiana Fort Wayne : ms. map of Fort Wayne said to have been made on July 18, 1795, for General Anthony Wayne",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2007629021/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/75693225",
+        "http://www.loc.gov/item/75693225/",
+        "https://search.catalog.loc.gov/instances/53c8a639-41dc-5c6c-a9d2-cb10dfa510e9",
+        "https://hdl.loc.gov/loc.gmd/g4094f.pm001950",
+        "http://www.loc.gov/resource/g4094f.pm001950/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hixon, w. w.",
+        "griswold, b. j. (bert joseph)"
+      ],
+      "date": "1907",
+      "dates": [
+        "1907"
+      ],
+      "description": [
+        "Includes index to points of interest and text. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 195 Available also through the Library of Congress Web site as a raster image. AACR2: 651/1"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:38.635Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-07",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/75693225/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd409/g4094/g4094f/pm001950.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd409/g4094/g4094f/pm001950.gif#h=150&w=200",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd409:g4094:g4094f:pm001950/full/pct:12.5/0/default.jpg#h=1392&w=1860",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd409:g4094:g4094f:pm001950/full/pct:25/0/default.jpg#h=2784&w=3720"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "indiana",
+        "fort wayne",
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-03-17t15:39:42.200000",
+        "75693225"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "panoramic maps",
+        "cities and towns",
+        "catalog",
+        "geography and map division"
+      ],
+      "score": 23.440886,
+      "shelf_id": "G4094.F7A3 1907 .G7",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps",
+        "indiana",
+        "united states",
+        "fort wayne",
+        "fort wayne (ind.)",
+        "aerial views"
+      ],
+      "timestamp": "2026-04-29T16:15:55.865Z",
+      "title": "Griswold's birdseye view of the city of Fort Wayne, Indiana indexed for ready reference",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/75693225/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/73693381",
+        "http://www.loc.gov/item/73693381/",
+        "https://search.catalog.loc.gov/instances/dc553f8a-df90-5797-93f7-0af84690ce60",
+        "https://hdl.loc.gov/loc.gmd/g4094f.pm001940",
+        "http://www.loc.gov/resource/g4094f.pm001940/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chicago lithographing co",
+        "ruger, a."
+      ],
+      "date": "1868",
+      "dates": [
+        "1868"
+      ],
+      "description": [
+        "Includes ill. and index to points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 194 Available also through the Library of Congress Web site as a raster image. Vault AACR2: 100; 651/1; 710/1"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-12T14:02:02.363Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-08",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-08"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/73693381/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd409/g4094/g4094f/pm001940.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd409/g4094/g4094f/pm001940.gif#h=150&w=195",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd409:g4094:g4094f:pm001940/full/pct:12.5/0/default.jpg#h=864&w=1124",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd409:g4094:g4094f:pm001940/full/pct:25/0/default.jpg#h=1728&w=2248"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "indiana",
+        "fort wayne",
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "73693381",
+        "2026-08-31t17:54:25.500000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "panoramic maps",
+        "cities and towns",
+        "catalog",
+        "geography and map division"
+      ],
+      "score": 23.440886,
+      "shelf_id": "G4094.F7A3 1868 .R8",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "indiana",
+        "united states",
+        "aerial views",
+        "fort wayne (ind.)",
+        "fort wayne"
+      ],
+      "timestamp": "2026-09-12T14:03:19.596Z",
+      "title": "Bird's eye view of the city of Fort Wayne, Indiana 1868",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/73693381/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2007626866",
+        "http://www.loc.gov/item/2007626866/",
+        "https://search.catalog.loc.gov/instances/9e7ade1e-a269-5a2a-a21c-bf42647864e4",
+        "https://hdl.loc.gov/loc.gmd/g4093am.gla00045",
+        "http://www.loc.gov/resource/g4093am.gla00045/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "allen county map co"
+      ],
+      "date": "1907",
+      "dates": [
+        "1907"
+      ],
+      "description": [
+        "Includes index. LC copy imperfect: Minor liquid staining around edges of all pages. Available also through the Library of Congress Web site as a raster image. Vendor: John Carbonell (eBay auction) Acquisitions control no. 2007-128"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:09.770Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-11",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2007626866/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd409m/g4093m/g4093am/gla00045/ca000001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd409m/g4093m/g4093am/gla00045/ca000001.gif#h=177&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd409m:g4093m:g4093am:gla00045:ca000001/full/pct:12.5/0/default.jpg#h=333&w=281",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd409m:g4093m:g4093am:gla00045:ca000001/full/pct:25/0/default.jpg#h=666&w=563"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "indiana",
+        "united states",
+        "allen county"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2008-09-08t13:38:37",
+        "2007626866",
+        "sheet",
+        "2025-06-07t02:07:03.900000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "county landownership maps",
+        "cultural landscapes",
+        "catalog",
+        "geography and map division"
+      ],
+      "score": 22.73563,
+      "shelf_id": "G1403.A4 A4 1907",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps",
+        "landowners",
+        "allen county",
+        "indiana",
+        "allen county (ind.)",
+        "united states",
+        "real property"
+      ],
+      "timestamp": "2026-04-29T15:53:34.229Z",
+      "title": "Plat book of Allen County, Indiana",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2007626866/"
+    }
+  ],
+  "reproductions": "<p>\nSome images in this collection are described in groups; others are \ndescribed individually. In some cases, all of the images in the \ngroup display online, in other cases they do not.\n</p>\n\n<p>\nYou can download online images yourself.  Alternatively, you can \npurchase copies of various types.\n</p>\n\n<ol>\n<p>\t\n<strong><li>Determine whether the desired materials can be retrieved \nonline.</strong>\n</p>\n<ul>\n<p>\t\n<li>Look in the <strong>Medium</strong> field above to determine whether\n the description is for one photograph or more than one.</li>\n </p>\n <p>\n<li>If the description is for a single item and it is displaying, \nyou can download or purchase a print.  Cite the number that begins \nwith &quot;LC-DIG...&quot; when purchasing copies through Library of \nCongress Duplication Services.\n</p>\n<p>\n<li>If the description is for more than one item and there is \na &quot;Click for more images&quot; icon displaying, select that. \nIndividual images will display; you can download or purchase prints. \nCite the number that begins with &quot;LC-DIG...&quot; when purchasing \ncopies through Library of Congress Duplication Services.\n</p>\n<p>\n<li>If the description is for more than one item and there is no\n &quot;Click for more images&quot; icon displaying, return to the\n  &quot;About this Item&quot; tab and select the &quot;<i>Check for \n  online items from this group</i>&quot; link.  Then select the \n  \"Obtaining Copies\" tab for any retrieved items that are of interest.\n</p>\n</ul>\n</li>\n\n<p>\n<strong><li>If the images do not display online</strong> -- Select images for reproduction through one of these methods:\n</p>\n<ul>\n<p>\t\n<li>Visit the Prints &amp; Photographs Reading Room and request to view \nthe group (general information about service in the reading room is \navailable at: <a href=\"//www.loc.gov/rr/print/info/001_ref.html\">https://www.loc.gov/rr/print/info/001_ref.html</a>).</li>  \n</p>\n<p>\n<li>P&amp;P reading room staff can provide up to 15 photocopies of items \nper calendar year. (Color images cannot be photocopied.) For assistance,\n see our <a href=\"//www.loc.gov/rr/askalib/ask-print.html\">Ask a Librarian</a> page. OR</li>\n</p>\n<p>\n<li>Hire a freelance researcher to do further selection for you \n(a list of researchers is available at: \n<a href=\"//www.loc.gov/rr/print/resource/013_pic.html\">https://www.loc.gov/rr/print/resource/013_pic.html</a>).\n</p>\n</ul>\n</li>\n</ol>\n\n<p>\n<strong>Purchasing Copies</strong>\n</p>\n\n<p>\nLibrary of Congress Duplication Services can make copies of various \ntypes from images in Prints & Photographs Division Collections.  \nPrice lists, contact information, and order forms are available on the \n<a href=\"//www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.\n</p>\n\n<p>\nCarol M. Highsmith sells prints of her photographs at: <a href=\"http://photographsamerica.com/\">http://photographsamerica.com/</a> .\n</p>  \n\n\n\n\n        ",
+  "resource": {
+    "caption": "original digital file",
+    "iiif_manifest_url": "https://www.loc.gov/resource/highsm.41101/manifest.json",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/highsm/41100/41101t.gif",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/highsm.41101/"
+  },
+  "resources": [
+    {
+      "caption": "original digital file",
+      "iiif_manifest_url": "https://www.loc.gov/resource/highsm.41101/manifest.json",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/highsm/41100/41101t.gif",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/highsm.41101/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796097119333,
+  "type": "zoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/highsm.41101/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/highsm.41101/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/highsm.41101/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/highsm.41101/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/highsm.41101/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/highsm.41101/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/highsm.41101/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/highsm.41101/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/highsm.41101/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/highsm.41101/?fo=json&st=text"
+  }
+}
